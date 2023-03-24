@@ -1,5 +1,5 @@
 <details>
-  <summary>2023-03-24 - Repository Structure</summary>
+  <summary>### 2023-03-24 - Repository Structure</summary>
 
   # Repository Structure 
   ## Context and Problem Statement
@@ -15,7 +15,7 @@
 </details>
 
 <details>
-  <summary>2023-03-02 - Project Management Tool</summary>
+  <summary>### 2023-03-02 - Project Management Tool</summary>
 
   # Project Management Tool 
   ## Context and Problem Statement
