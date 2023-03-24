@@ -38,6 +38,43 @@ In the following, the most notable and important decisions the project team has 
 </details>
 
 <details>
+  <summary>2023-03-09 - Backend Technology</summary>
+
+  # Backend Technology 
+  ## Context and Problem Statement
+  A main technology has to be chosen for the backend part of the application.
+  ## Considered Options
+  * PHP Symfony
+  * PHP Laravel
+  * PHP Slim
+  * ExpressJS
+  * Ruby on Rails
+  * Python Flask
+  * Java Spring
+  ## Decision Outcome
+  Chosen option: **Python Flask**, because 
+  Python is a programming language all team members are familiar with.
+</details>
+
+<details>
+  <summary>2023-03-09 - Frontend Technology</summary>
+
+  # Frontend Technology 
+  ## Context and Problem Statement
+  A main technology has to be chosen for the frontend part of the application.
+  ## Considered Options
+  * React
+  * Angular
+  * VueJS
+  * Svelte
+  * jQuery
+  ## Decision Outcome
+  Chosen option: **VueJS**, because 
+  for this technology, there is already professional know-how and experience available in the team
+</details>
+
+
+<details>
   <summary>2023-03-02 - Project Management Tool</summary>
 
   # Project Management Tool 
