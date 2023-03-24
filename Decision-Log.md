@@ -26,6 +26,7 @@ In the following, the most notable and important decisions the project team has 
 <details>
   <summary>2023-03-24 - Repository Structure</summary>
 
+  ---
   # Repository Structure 
   ## Context and Problem Statement
   Because the project at hand will be made up from different subparts like frontend, backend and cv algorithms, the decision must be made if these subparts 
@@ -38,11 +39,14 @@ In the following, the most notable and important decisions the project team has 
   this will heavily simplify the development and especially the testing workflow. Different team members will work on different subparts of the project 
   and a variety of repositories makes it more difficult to let the subcomponents communicate with each other when progress is not equal among the 
   repositories.
+
+  ---
 </details>
 
 <details>
   <summary>2023-03-09 - Backend Technology</summary>
 
+  ---
   # Backend Technology 
   ## Context and Problem Statement
   A main technology has to be chosen for the backend part of the application.
@@ -57,11 +61,14 @@ In the following, the most notable and important decisions the project team has 
   ## Decision Outcome
   Chosen option: **Python Flask**, because 
   Python is a programming language all team members are familiar with.
+
+  ---
 </details>
 
 <details>
   <summary>2023-03-09 - Database Technology</summary>
 
+  ---
   # Database Technology 
   ## Context and Problem Statement
   A main technology has to be chosen for the database of the application.
@@ -77,11 +84,14 @@ In the following, the most notable and important decisions the project team has 
   the application does neither need concurrent operations nor stored procedures or any other heavily complex database functionality. Instead, attributes 
   like portability, low overhead, extensibility and the ease of use have made the difference for this decision. The project at hand targets a small, 
   lightweight application, which is why a lightweight database solution seems to be an excellent fit.  
+
+  ---
 </details>
 
 <details>
   <summary>2023-03-09 - Frontend Technology</summary>
 
+  ---
   # Frontend Technology 
   ## Context and Problem Statement
   A main technology has to be chosen for the frontend part of the application.
@@ -94,11 +104,14 @@ In the following, the most notable and important decisions the project team has 
   ## Decision Outcome
   Chosen option: **VueJS**, because 
   for this technology, there is already professional know-how and experience available in the team
+
+  ---
 </details>
 
 <details>
   <summary>2023-03-09 - Computer Vision Technology</summary>
 
+  ---
   # Computer Vision Technology 
   ## Context and Problem Statement
   A main technology has to be chosen for the computer vision part of the application.
@@ -111,11 +124,14 @@ In the following, the most notable and important decisions the project team has 
   ## Decision Outcome
   Chosen option: **TensorFlow**, because 
   it is the most all-encompassing library regarding machine learning, neural networks and computer vision.
+
+  ---
 </details>
 
 <details>
   <summary>2023-03-02 - Project Management Tool</summary>
 
+  ---
   # Project Management Tool 
   ## Context and Problem Statement
   To execute a project successfully, project management tools are needed to track issues and progress and to distribute work among team members.
@@ -128,4 +144,6 @@ In the following, the most notable and important decisions the project team has 
   Chosen option: **GitHub Project**, because 
   this tool provides an amazing kanban board which perfectly aligns with the content of the module "Software Project 4". In addition, GitHub Projects is 
   linkable with GitHub repositories and corresponding project issues. Both arguments are reason enough to give GitHub the go-ahead.
+
+  ---
 </details>
