@@ -73,6 +73,22 @@ In the following, the most notable and important decisions the project team has 
   for this technology, there is already professional know-how and experience available in the team
 </details>
 
+<details>
+  <summary>2023-03-09 - Computer Vision Technology</summary>
+
+  # Computer Vision Technology 
+  ## Context and Problem Statement
+  A main technology has to be chosen for the computer vision part of the application.
+  ## Considered Options
+  * OpenCV
+  * SimpleCV
+  * TensorFlow
+  * Keras
+  * Matlab
+  ## Decision Outcome
+  Chosen option: **TensorFlow**, because 
+  it is the most all-encompassing library regarding machine learning, neural networks and computer vision.
+</details>
 
 <details>
   <summary>2023-03-02 - Project Management Tool</summary>
