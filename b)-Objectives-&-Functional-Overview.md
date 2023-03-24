@@ -11,5 +11,17 @@ The aspired time savings can only be achieved if the targeted product ensures th
 Therefore, the project team will prioritize features and adjustments supporting these goals.
 
 ### Functional overview
-To deliver a product which accomplishes the objectives formulated above, some key features / functionalities need to be implemented:
-1. 
+
+To deliver a product which accomplishes the set objectives, some key features / functionalities need to be implemented:  
+
+##### Frontend
+- ...  
+- ...
+
+##### Backend
+- ...  
+- ...
+
+##### Computer Vision  
+- ...  
+- ...
