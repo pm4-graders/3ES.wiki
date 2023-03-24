@@ -57,6 +57,26 @@ In the following, the most notable and important decisions the project team has 
 </details>
 
 <details>
+  <summary>2023-03-09 - Database Technology</summary>
+
+  # Database Technology 
+  ## Context and Problem Statement
+  A main technology has to be chosen for the database of the application.
+  ## Considered Options
+  * PostgreSQL
+  * MySQL
+  * MariaDB
+  * MSQL
+  * SQLite
+  * NoSQL Solutions
+  ## Decision Outcome
+  Chosen option: **SQLite**, because 
+  the application does neither need concurrent operations nor stored procedures or any other heavily complex database functionality. Instead, attributes 
+  like portability, low overhead, extensibility and the ease of use have made the difference for this decision. The project at hand targets a small, 
+  lightweight application, which is why a lightweight database solution seems to be an excellent fit.  
+</details>
+
+<details>
   <summary>2023-03-09 - Frontend Technology</summary>
 
   # Frontend Technology 
