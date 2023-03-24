@@ -3,7 +3,7 @@ In the following, the most notable and important decisions the project team has 
 <details>
   <summary>2023-03-24 - Branching</summary>
 
-  # Repository Structure 
+  # Branching
   ## Context and Problem Statement
   With many engineers working in the same code-base, it's important to have a strategy for how individuals work together, thus a decision has to be made 
   how the development workflow will look like and how branches are created, removed and merged.
@@ -12,7 +12,7 @@ In the following, the most notable and important decisions the project team has 
   * Continuous Integration
   * Feature Branches
   ## Decision Outcome
-  Chosen option: "Feature Branches", because 
+  Chosen option: **Feature Branches**, because 
   in feature branch development, individual engineers or teams of engineers do not merge their branch until a feature is complete. By working on a 
   separate branch, developers can avoid breaking the main development branch, reducing the risk of conflicts and bugs. In addition, feature branching 
   allows developers to work on different features and issues simultaneously without interfering with each other's work. This approach enables greater 
@@ -31,7 +31,7 @@ In the following, the most notable and important decisions the project team has 
   * One single repository
   * Three separate repositories
   ## Decision Outcome
-  Chosen option: "One single repository", because 
+  Chosen option: **One single repository**, because 
   this will heavily simplify the development and especially the testing workflow. Different team members will work on different subparts of the project 
   and a variety of repositories makes it more difficult to let the subcomponents communicate with each other when progress is not equal among the 
   repositories.
@@ -49,7 +49,7 @@ In the following, the most notable and important decisions the project team has 
   * ClickUp
   * Nifty
   ## Decision Outcome
-  Chosen option: "GitHub Project", because 
+  Chosen option: **GitHub Project**, because 
   this tool provides an amazing kanban board which perfectly aligns with the content of the module "Software Project 4". In addition, GitHub Projects is 
   linkable with GitHub repositories and corresponding project issues. Both arguments are reason enough to give GitHub the go-ahead.
 </details>
