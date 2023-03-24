@@ -19,6 +19,7 @@ In the following, the most notable and important decisions the project team has 
   allows developers to work on different features and issues simultaneously without interfering with each other's work. This approach enables greater 
   flexibility and can result in faster feedback and higher productivity. Finally, by isolating new features on separate branches, developers can test and 
   validate changes in a controlled environment, reducing the risk of affecting other parts of the codebase.
+  
   ---
 </details>
 
