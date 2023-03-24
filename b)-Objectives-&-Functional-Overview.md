@@ -12,16 +12,23 @@ Therefore, the project team will prioritize features and adjustments supporting 
 
 ### Functional overview
 
-To deliver a product which accomplishes the set objectives, some key features / functionalities need to be implemented:  
+To deliver a product which accomplishes the objectives set, some key features / functionalities need to be implemented:  
 
 ##### Frontend
-- ...  
-- ...
+- Scanning of images  
+- Sending image blobs to web server
+- Providing an appealing user interface
 
 ##### Backend
-- ...  
-- ...
+- Accept and memorize image blobs   
+- Transform recognized image data into digital format
+- Transform memorized exam results into an aggregated format
+- Call computer vision algorithm 
+- Receive scores in digital format
+- Execute verification of results by comparing the sum of all scores with checksum
+- Inform user if recognition of image data is likely error-prone
 
 ##### Computer Vision  
-- ...  
-- ...
+- Recognize hand-written digits on exam cover sheet
+- Return digits in digital format
+- Return alert if the recognition security is below a certain threshold
