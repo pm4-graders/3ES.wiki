@@ -5,7 +5,8 @@ The overall main objective of the application this project aims to develop is fo
 The aspired time savings can only be achieved if the targeted product ensures the following sub-objectives:
 1. Smooth and error-free scanning process
 2. Fast and secure data management
-3. Simple and appealing user experience  
+3. Simple and appealing user experience   
+  
 Therefore, the project team will prioritize features and adjustments supporting these goals.
 
 ### Functional overview
