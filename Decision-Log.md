@@ -1,7 +1,7 @@
 <details>
   <summary>2023-03-24 - Repository Structure</summary>
 
-  ### Repository Structure 
+  # Repository Structure 
   ## Context and Problem Statement
   Because the project at hand will be made up from different subparts like frontend, backend and cv algorithms, the decision must be made if these subparts 
   should be separated into their individual repositories or if all components should be developed and maintained in a single repository.
