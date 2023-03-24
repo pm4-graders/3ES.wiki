@@ -17,6 +17,8 @@ To deliver a product which accomplishes the objectives set, some key features / 
 ##### Frontend
 - Scanning of images  
 - Sending image blobs to web server
+- Receiving feedback from web server
+- Display feedback from web server to user
 - Providing an appealing user interface
 
 ##### Backend
