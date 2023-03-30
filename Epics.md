@@ -41,3 +41,10 @@ As a software developer, I want to implement E2E testing for my application so t
 **Acceptance Criteria:**
 * The E2E testing framework should be integrated with the CI/CD pipeline so that the tests are run automatically whenever changes are made to the codebase.
 * E2E test the functionalities of this Epic
+
+### User Story 6: C4 Diagrams
+
+As a software engineer, I want to create C4-diagrams for our software project, so that I can easily communicate the system architecture to other team members and stakeholders
+
+**Acceptance Criteria:**
+*  The C4-diagram should accurately reflect the current state of the software system architecture.
