@@ -2,7 +2,7 @@
 This epic contains the basic functions of the app, as well as the interaction of the individual components. This serves as a basis to properly integrate deployment and E2E testing.
 
 ### User Story 1: Make a Photo
-As a User, I want to make a Photo with the camera and upload the photo to the Server. The photo needs to be saved on the server for further processing
+As a User, I want to make a Photo with the camera and upload the photo to the Server.
 
 **Acceptance Criteria:**
 * User can use his Phone Camera to take a photo
