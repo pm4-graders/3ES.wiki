@@ -34,4 +34,10 @@ As a developer, I want the deployment process to be automated so that I can focu
 * All tests pass before the build is considered successful
 (tbd)
 
+### User Story 5: Integrate E2E Testing
 
+As a software developer, I want to implement E2E testing for my application so that I can detect issues that may arise from the interaction of different components of my application. 
+
+**Acceptance Criteria:**
+* The E2E testing framework should be integrated with the CI/CD pipeline so that the tests are run automatically whenever changes are made to the codebase.
+* E2E test the functionalities of this Epic
