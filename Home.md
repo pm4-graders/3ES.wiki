@@ -5,7 +5,3 @@ Among other things due to these reasons, the cantonal high school of Sargans, a 
 
 ### Outlook
 The project team is enthusiastic regarding the idea outlined above. Besides the fact that this mandate gives students the chance to develop an application under more or less realistic circumstances in cooperation with a true client, the authors also believe in the benefits and the overall impact such a product could have for school organizations. Furthermore, this project will require a broad mixture of technologies ranging from front- and backend concepts in the web environment to the wide field of computer vision algorithms. Therefore, the decision has been taken to tackle this challenge and the authors are looking forward to getting hands on an amazing venture and they have great confidence in a symbiotic outcome which will benefit the client as well as the engineering team leading to a picture-perfect win-win scenario.
-
-$$
-&rarr
-$$
