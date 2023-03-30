@@ -14,3 +14,6 @@ $$
 = \overrightarrow{a}m
 \end{equation}   
 $$
+$$
+&rarr
+$$
