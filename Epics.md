@@ -32,7 +32,7 @@ As a developer, I want the deployment process to be automated so that I can focu
 
 **Acceptance Criteria:**
 * All tests pass before the build is considered successful
-(tbd)
+* (tbd)
 
 ### User Story 5: Integrate E2E Testing
 
