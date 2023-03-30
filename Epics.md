@@ -48,3 +48,18 @@ As a software engineer, I want to create C4-diagrams for our software project, s
 
 **Acceptance Criteria:**
 *  The C4-diagram should accurately reflect the current state of the software system architecture.
+
+# Epic 3 - Results Parsing
+The CV script can parse documents and returns the corresponding contents (stubbed or low accuracy). The backend validates the content and stores the content in the database. The backend sends a corresponding success/failure message to the frontend, which the frontend displays to the user.
+
+# Epic 4 - Entries management
+The backend makes the scanned entries available to the frontend (CRUD).
+These are displayed as a list in the frontend. It is also possible to determine for which examination the scans are uploaded.
+
+CV script improves...
+
+# Epic 5 - Manage Settings and generate Excel
+Settings are added in the frontend. Incorrect entries can be corrected from the frontend. The backend saves corrections. The backend can generate an Excel file from the entries for a check.
+
+# Epic 6 - Finish
+Finalise technical report, bug fixes, user tests
