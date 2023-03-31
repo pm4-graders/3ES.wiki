@@ -49,6 +49,20 @@ As a software engineer, I want to create C4-diagrams for our software project, s
 **Acceptance Criteria:**
 *  The C4-diagram should accurately reflect the current state of the software system architecture.
 
+### User Story 7: Clean and well-documented code for easy maintenance and understanding.
+As a software developer, I want clean and well-documented code so that I can easily understand it and maintain it in the future.
+
+**Acceptance Criteria:**
+
+* The code should follow best practices for naming conventions, indentation, and formatting.
+* All code should have meaningful comments that explain its purpose and functionality.
+* The code should be modular and easy to read, with clear separation of concerns.
+* There should be no unused code or redundant comments.
+* The documentation should be up-to-date, including the project overview, installation guidelines, APIs, and any other relevant information.
+* The code should be tested thoroughly, with clear and concise test cases that cover all possible scenarios.
+* The code should be peer-reviewed to ensure compliance with these requirements.
+
+
 # Epic 3 - Results Parsing
 The CV script can parse documents and returns the corresponding contents (stubbed or low accuracy). The backend validates the content and stores the content in the database. The backend sends a corresponding success/failure message to the frontend, which the frontend displays to the user.
 
