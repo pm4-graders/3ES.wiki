@@ -3,7 +3,7 @@ The project team decided to focus on web-related technologies due to various rea
 | Area       | Technology   |
 |------------|--------------|
 | Frontend   | VueJS        |
-| Backend    | Python Flask |
+| Backend    | FastApi + Peewee |
 | Database   | SQLite       |
 | Algorithms | Tensorflow   |
 
