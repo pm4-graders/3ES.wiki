@@ -62,15 +62,26 @@ As a software developer, I want clean and well-documented code so that I can eas
 * The code should be tested thoroughly, with clear and concise test cases that cover all possible scenarios.
 * The code should be peer-reviewed to ensure compliance with these requirements.
 
+# Epic 3 - Results Parsing & Entries management
+The CV script can parse documents and returns the corresponding contents (stubbed or low accuracy). The backend validates the content and stores it in the database. The backend sends a corresponding success/failure message to the frontend, which the frontend displays to the user. The backend makes the scanned entries available to the frontend (CRUD). The entries are displayed as a list in the frontend. It is also possible to determine for which examination the scans are uploaded.
 
-# Epic 3 - Results Parsing
-The CV script can parse documents and returns the corresponding contents (stubbed or low accuracy). The backend validates the content and stores the content in the database. The backend sends a corresponding success/failure message to the frontend, which the frontend displays to the user.
+### User Story 1: Scan exam cover page
+As a user, I want to be able to scan an exam cover page and receive instant feedback regarding success / failure of the scanning process.
 
-# Epic 4 - Entries management
-The backend makes the scanned entries available to the frontend (CRUD).
-These are displayed as a list in the frontend. It is also possible to determine for which examination the scans are uploaded.
+**Acceptance Criteria:**
+* User is able to scan exam cover page
+* User receives success / failure message after submitting an image
+* E2E Frontend tests regarding user feedback are passed
 
-CV script improves...
+### User Story 2: Review scanning results
+As a user, I want to be able to review all scanned exam cover pages. This includes the possibility of manually edit the scores and to view the image made once again.
+
+**Acceptance Criteria:**
+* User has access to a list-like webpage containing all scans for a certain exam
+* User is able to edit the automatically created scores manually
+* User is able to view all scans retrospectively
+* E2E Frontend tests regarding the admin view are passed
+
 
 # Epic 5 - Manage Settings and generate Excel
 Settings are added in the frontend. Incorrect entries can be corrected from the frontend. The backend saves corrections. The backend can generate an Excel file from the entries for a check.
