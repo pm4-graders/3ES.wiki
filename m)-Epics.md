@@ -26,7 +26,7 @@ As a computer vision developer, I want to work with a clean and lightweight skel
 * CV framework included
 * CV script returns stubbed data
 
-# Epic 2 - Basic flow from Scanner to CV-Script
+# Epic 2 - Basics
 This epic contains the basic functions of the app, as well as the interaction of the individual components. This serves as a basis to properly integrate deployment and E2E testing.
 
 
@@ -90,7 +90,7 @@ As a software developer, I want clean and well-documented code so that I can eas
 * The code should be tested thoroughly, with clear and concise test cases that cover all possible scenarios.
 * The code should be peer-reviewed to ensure compliance with these requirements.
 
-# Epic 3 - Results Parsing & Entries management
+# Epic 3 - Results
 The CV script can parse documents and returns the corresponding contents (stubbed or low accuracy). The backend validates the content and stores it in the database. The backend sends a corresponding success/failure message to the frontend, which the frontend displays to the user. The backend makes the scanned entries available to the frontend (CRUD). The entries are displayed as a list in the frontend. It is also possible to determine for which examination the scans are uploaded.
 
 ### User Story 1: Receive feedback after scanning an exam cover page
@@ -140,10 +140,8 @@ As a software developer, I want clean and well-documented code so that I can eas
 * The code should be tested thoroughly, with clear and concise test cases that cover all possible scenarios.
 * The code should be peer-reviewed to ensure compliance with these requirements.
 
-
-
-# Epic 5 - Manage Settings and generate Excel
+# Epic 5 - Settings & Export
 Settings are added in the frontend. Incorrect entries can be corrected from the frontend. The backend saves corrections. The backend can generate an Excel file from the entries for a check.
 
-# Epic 6 - Finish
-Finalise technical report, bug fixes, user tests
+# Epic 6 - Closing
+Finalize technical report, bug fixes, user tests
