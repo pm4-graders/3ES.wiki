@@ -69,6 +69,7 @@ The CV script can parse documents and returns the corresponding contents (stubbe
 As a user, I want to be able to scan an exam cover page and receive instant feedback regarding success / failure of the scanning process.
 
 **Acceptance Criteria:**
+
 * User is able to scan exam cover page
 * User receives success / failure message after submitting an image
 * E2E Frontend tests regarding user feedback are passed
@@ -77,6 +78,7 @@ As a user, I want to be able to scan an exam cover page and receive instant feed
 As a user, I want to be able to review all scanned exam cover pages. 
 
 **Acceptance Criteria:**
+
 * User has access to a list-like webpage containing all scans for a certain exam
 * User can choose between different exams which then leads to an overview of all scanned pages
 
@@ -84,6 +86,7 @@ As a user, I want to be able to review all scanned exam cover pages.
 As a user, I want to be able to manually edit the exam task scores in digital format.
 
 **Acceptance Criteria:**
+
 * User has access to input fields containing the scores
 * User is able to edit & update these scores manually
 
@@ -91,9 +94,22 @@ As a user, I want to be able to manually edit the exam task scores in digital fo
 As a user, I want to be able to view all scans retrospectively and to view the image made once again.
 
 **Acceptance Criteria:**
+
 * User has access to images representing the scans
 * User can download these images
 
+### User Story 7: Clean and well-documented code for easy maintenance and understanding.
+As a software developer, I want clean and well-documented code so that I can easily understand it and maintain it in the future.
+
+**Acceptance Criteria:**
+
+* The code should follow best practices for naming conventions, indentation, and formatting.
+* All code should have meaningful comments that explain its purpose and functionality.
+* The code should be modular and easy to read, with clear separation of concerns.
+* There should be no unused code or redundant comments.
+* The documentation should be up-to-date, including the project overview, installation guidelines, APIs, and any other relevant information.
+* The code should be tested thoroughly, with clear and concise test cases that cover all possible scenarios.
+* The code should be peer-reviewed to ensure compliance with these requirements.
 
 
 
