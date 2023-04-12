@@ -90,15 +90,16 @@ As a user, I want to be able to manually edit the exam task scores in digital fo
 * User has access to input fields containing the scores
 * User is able to edit & update these scores manually
 
-### User Story 3: View the scans retrospectively
+### User Story 4: View the scans retrospectively
 As a user, I want to be able to view all scans retrospectively and to view the image made once again.
 
 **Acceptance Criteria:**
 
 * User has access to images representing the scans
 * User can download these images
+* Images are stored in a list-like view which contains all scanned cover pages
 
-### User Story 7: Clean and well-documented code for easy maintenance and understanding.
+### User Story 5: Clean and well-documented code for easy maintenance and understanding.
 As a software developer, I want clean and well-documented code so that I can easily understand it and maintain it in the future.
 
 **Acceptance Criteria:**
