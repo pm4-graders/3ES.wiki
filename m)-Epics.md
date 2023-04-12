@@ -1,3 +1,31 @@
+# Epic 1 - Setup
+This epic deals with all actions regarding the basic setup of the project. This includes the choice of technologies as well as the creation of a basic code skeleton containing these technologies and chosen frameworks. In addition, basic build pipeline and deployment platform needs to be chosen and provided.
+
+### User Story 1: Frontend Setup
+As a frontend developer, I want to work with a clean and lightweight skeleton which already contains all relevant technologies needed.
+
+**Acceptance Criteria:**
+
+* Frontend web framework included
+* Test frameworks included
+* Style frameworks included
+
+### User Story 2: Backend Setup
+As a backend developer, I want to work with a clean and lightweight skeleton which already contains all relevant technologies needed.
+
+**Acceptance Criteria:**
+
+* Backend web framework included
+* Test frameworks included
+
+### User Story 3: CV Setup
+As a computer vision developer, I want to work with a clean and lightweight skeleton which already contains all relevant technologies needed.
+
+**Acceptance Criteria:**
+
+* CV framework included
+* CV script returns stubbed data
+
 # Epic 2 - Basic flow from Scanner to CV-Script
 This epic contains the basic functions of the app, as well as the interaction of the individual components. This serves as a basis to properly integrate deployment and E2E testing.
 
