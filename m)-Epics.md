@@ -65,7 +65,7 @@ As a software developer, I want clean and well-documented code so that I can eas
 # Epic 3 - Results Parsing & Entries management
 The CV script can parse documents and returns the corresponding contents (stubbed or low accuracy). The backend validates the content and stores it in the database. The backend sends a corresponding success/failure message to the frontend, which the frontend displays to the user. The backend makes the scanned entries available to the frontend (CRUD). The entries are displayed as a list in the frontend. It is also possible to determine for which examination the scans are uploaded.
 
-### User Story 1: Scan exam cover page
+### User Story 1: Receive feedback after scanning an exam cover page
 As a user, I want to be able to scan an exam cover page and receive instant feedback regarding success / failure of the scanning process.
 
 **Acceptance Criteria:**
@@ -74,13 +74,27 @@ As a user, I want to be able to scan an exam cover page and receive instant feed
 * E2E Frontend tests regarding user feedback are passed
 
 ### User Story 2: Review scanning results
-As a user, I want to be able to review all scanned exam cover pages. This includes the possibility of manually edit the scores and to view the image made once again.
+As a user, I want to be able to review all scanned exam cover pages. 
 
 **Acceptance Criteria:**
 * User has access to a list-like webpage containing all scans for a certain exam
-* User is able to edit the automatically created scores manually
-* User is able to view all scans retrospectively
-* E2E Frontend tests regarding the admin view are passed
+* User can choose between different exams which then leads to an overview of all scanned pages
+
+### User Story 3: Edit scores manually and retrospectively
+As a user, I want to be able to manually edit the exam task scores in digital format.
+
+**Acceptance Criteria:**
+* User has access to input fields containing the scores
+* User is able to edit & update these scores manually
+
+### User Story 3: View the scans retrospectively
+As a user, I want to be able to view all scans retrospectively and to view the image made once again.
+
+**Acceptance Criteria:**
+* User has access to images representing the scans
+* User can download these images
+
+
 
 
 # Epic 5 - Manage Settings and generate Excel
