@@ -2,7 +2,7 @@ This page serves as a documentation of the team's reflections after every two-we
 
 ## 1 - March 24
 
-After debating about the communication processes of the team so far, the members came to the conclusion that these processes seem to be very functional and efficient until now. The developers had little problem to collaborate and to share ideas or advices. However, it must be said that there was a disfunctional part of communication regarding the infrastructure requirements. The team focused too heavy on business-related issues and software and missed to deliver the infrastructure setup on time. Therefore, the team intends to do it the next time better. This means that all members create a todo list before each meeting. These todo lists get processed at the end of the meeting to ensure that nothing relevant gets forgotten. 
+After debating about the communication processes so far, the team members came to the conclusion that these processes seem to be very functional and efficient until now. The developers had little problem to collaborate and to share ideas or advices. However, it must be said that there was a disfunctional part of communication regarding the infrastructure requirements. The team focused too heavy on business-related issues and software and missed to deliver the infrastructure setup on time. Therefore, the team intends to do it the next time better. This means that all members create a todo list before each meeting. These todo lists get processed at the end of the meeting to ensure that nothing relevant gets forgotten. 
 
 ## 2 - April 7
 
