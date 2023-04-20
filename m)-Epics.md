@@ -132,7 +132,7 @@ As a software developer, I want clean and well-documented code so that I can eas
 * The code should be peer-reviewed to ensure compliance with these requirements.
 
 # Epic 5 - Settings & Export
-Settings are added in the frontend. Incorrect entries can be corrected from the frontend. The backend saves corrections. The backend can generate an Excel file from the entries for a check. The exam entries are displayed as a list in the frontend. It is also possible to determine for which examination the scans are uploaded.
+Settings are added in the frontend. Incorrect entries can be corrected from the frontend. The backend saves corrections. The exam entries are displayed as a list in the frontend. It is also possible to determine for which examination the scans are uploaded.The backend can generate an Excel file from the entries for a check. 
 
 ### User Story 1: Edit scores manually and retrospectively
 As a user, I want to be able to manually edit the exam task scores in digital format.
@@ -150,6 +150,14 @@ As a user, I want to be able to view all scans retrospectively and to view the i
 * User has access to images representing the scans
 * User can download these images
 * Images are stored in a list-like view which contains all scanned cover pages
+
+### User Story 3: Export data into excel
+As a user, I want to export all scanned data into an excel file
+
+**Acceptance Criteria:**
+
+* User can export data with one simple click
+* Export works stable and for all different kinds of score combinations correctly
 
 # Epic 6 - Closing
 Finalize technical report, bug fixes, user tests
