@@ -8,11 +8,11 @@ Besides that, the iteration goals were all met so far. But in the end of the ite
 
 ## 2 - April 7
 
-...
+The retrospective discussion resulted in the cognition that most of the tasks were executed even better or faster than expected. Therefore, the team realized that the schedule decisions made two weeks earlier were actually even too conservative. More could have be done in the same time which is why one decision this retrospective encouraged was to be more confident in the team member's skills. Speaking about the goals set in the first retrospective, the team has the opinion that these lessons learned were implemented very good. Problems which arised during the first iteration were now completely absent.
 
 ## 3 - April 21
 
-...
+This retrospective did not lead to ground breaking realizations or even changes in the workflow of the team. The goals set were more or less fully met. One developer did an exceptionally well job by bringing the computer vision part of the project miles forward which potentially will free some resources to put into other areas of the project. Due to the difficulties of predicing how time consuming the computer vision part will be, the team planned the schedule of this part of the project also conservatively. Despite the functionality was now implemented faster than expected, the team still takes in the point of view that this conservative schedule was the right choice because one could not know how fast the problems set could be potentially solved.
 
 ## 4 - May 5
 
