@@ -91,7 +91,7 @@ As a software developer, I want clean and well-documented code so that I can eas
 * The code should be peer-reviewed to ensure compliance with these requirements.
 
 # Epic 3 - Results
-The CV script can parse documents and returns the corresponding contents (stubbed or low accuracy). The backend validates the content and stores it in the database. The backend sends a corresponding success/failure message to the frontend, which the frontend displays to the user. The backend makes the scanned entries available to the frontend (CRUD). The entries are displayed as a list in the frontend. It is also possible to determine for which examination the scans are uploaded.
+The CV script can parse documents and returns the corresponding contents (stubbed or low accuracy). The backend validates the content and stores it in the database. The backend sends a corresponding success/failure message to the frontend, which the frontend displays to the user. The backend makes the scanned entries available to the frontend (CRUD).
 
 ### User Story 1: Receive feedback after scanning an exam cover page
 As a user, I want to be able to scan an exam cover page and receive instant feedback regarding success / failure of the scanning process.
@@ -110,24 +110,15 @@ As a user, I want to be able to review all scanned exam cover pages.
 * User has access to a list-like webpage containing all scans for a certain exam
 * User can choose between different exams which then leads to an overview of all scanned pages
 
-### User Story 3: Edit scores manually and retrospectively
-As a user, I want to be able to manually edit the exam task scores in digital format.
+### User Story 3: Availability of scanned data
+As a frontend developer, I want to have access to all data related to already made scans
 
 **Acceptance Criteria:**
 
-* User has access to input fields containing the scores
-* User is able to edit & update these scores manually
+* Backend provides a route which delivers exam data retrospectively
+* Route is stable
 
-### User Story 4: View the scans retrospectively
-As a user, I want to be able to view all scans retrospectively and to view the image made once again.
-
-**Acceptance Criteria:**
-
-* User has access to images representing the scans
-* User can download these images
-* Images are stored in a list-like view which contains all scanned cover pages
-
-### User Story 5: Clean and well-documented code for easy maintenance and understanding.
+### User Story 4: Clean and well-documented code for easy maintenance and understanding.
 As a software developer, I want clean and well-documented code so that I can easily understand it and maintain it in the future.
 
 **Acceptance Criteria:**
@@ -141,7 +132,24 @@ As a software developer, I want clean and well-documented code so that I can eas
 * The code should be peer-reviewed to ensure compliance with these requirements.
 
 # Epic 5 - Settings & Export
-Settings are added in the frontend. Incorrect entries can be corrected from the frontend. The backend saves corrections. The backend can generate an Excel file from the entries for a check.
+Settings are added in the frontend. Incorrect entries can be corrected from the frontend. The backend saves corrections. The backend can generate an Excel file from the entries for a check. The exam entries are displayed as a list in the frontend. It is also possible to determine for which examination the scans are uploaded.
+
+### User Story 1: Edit scores manually and retrospectively
+As a user, I want to be able to manually edit the exam task scores in digital format.
+
+**Acceptance Criteria:**
+
+* User has access to input fields containing the scores
+* User is able to edit & update these scores manually
+
+### User Story 2: View the scans retrospectively
+As a user, I want to be able to view all scans retrospectively and to view the image made once again.
+
+**Acceptance Criteria:**
+
+* User has access to images representing the scans
+* User can download these images
+* Images are stored in a list-like view which contains all scanned cover pages
 
 # Epic 6 - Closing
 Finalize technical report, bug fixes, user tests
