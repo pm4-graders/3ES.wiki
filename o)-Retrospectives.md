@@ -8,7 +8,9 @@ Besides that, the iteration goals were all met so far. But in the end of the ite
 
 ## 2 - April 7
 
-The retrospective discussion resulted in the cognition that most of the tasks were executed even better or faster than expected. Therefore, the team realized that the schedule decisions made two weeks earlier were actually even too conservative. More could have be done in the same time which is why one decision this retrospective encouraged was to be more confident in the team member's skills. Speaking about the goals set in the first retrospective, the team has the opinion that these lessons learned were implemented very good. Problems which arised during the first iteration were now completely absent.
+The retrospective discussion resulted in the cognition that most of the tasks were executed even better or faster than expected. Therefore, the team realized that the schedule decisions made two weeks earlier were actually even too conservative. More could have be done in the same time which is why one decision this retrospective encouraged was to be more confident in the team member's skills. 
+
+Speaking about the goals set in the first retrospective, the team has the opinion that these lessons learned were implemented very good. Problems which arised during the first iteration were now more or less absent. But the team still sometimes experienced fuzzy communication which manifested itself in duplicated questions or answers during the project meetings. To tacke this problem, the team 
 
 ## 3 - April 21
 
